@@ -33,7 +33,7 @@ steps:
       - --memory=1Gi
       - --max-instances=1
       - --allow-unauthenticated
-      - --set-env-vars=SPRING_H2_CONSOLE_ENABLED=false
+      - --set-env-vars=SPRING_H2_CONSOLE_ENABLED=true,SPRING_H2_CONSOLE_SETTINGS_WEB_ALLOW_OTHERS=true,SPRING_DATASOURCE_PASSWORD=meetspace-demo-123
 
 images:
   - ${_REGION}-docker.pkg.dev/${_PROJECT_ID}/${_REPOSITORY}/${_SERVICE}:latest
